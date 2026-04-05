@@ -5,3 +5,5 @@ build
 .env.*
 !.env.example
 dist
+# Ignore le .zip de déploiement
+*.zip
