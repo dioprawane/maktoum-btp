@@ -1,0 +1,108 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@theme {
+	/* Couleurs MAKTOUM BTP - Orange & Bleu foncé */
+	--color-primary-50: #fff7ed;
+	--color-primary-100: #ffedd5;
+	--color-primary-200: #fed7aa;
+	--color-primary-300: #fdba74;
+	--color-primary-400: #fb923c;
+	--color-primary-500: #f97316;
+	--color-primary-600: #ea580c;
+	--color-primary-700: #c2410c;
+	--color-primary-800: #9a3412;
+	--color-primary-900: #7c2d12;
+	--color-primary-950: #431407;
+
+	--color-dark: #0f172a;
+	--color-dark-light: #1e293b;
+	--color-dark-medium: #334155;
+
+	--color-accent: #f97316;
+	--color-accent-light: #fb923c;
+	--color-accent-dark: #ea580c;
+
+	--color-neutral-50: #f8fafc;
+	--color-neutral-100: #f1f5f9;
+	--color-neutral-200: #e2e8f0;
+	--color-neutral-300: #cbd5e1;
+	--color-neutral-400: #94a3b8;
+	--color-neutral-500: #64748b;
+	--color-neutral-600: #475569;
+	--color-neutral-700: #334155;
+	--color-neutral-800: #1e293b;
+	--color-neutral-900: #0f172a;
+
+	/* Fonts */
+	--font-sans: 'Inter', system-ui, sans-serif;
+	--font-heading: 'Inter', system-ui, sans-serif;
+}
+
+/* Styles de base */
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: var(--font-sans);
+	background-color: #ffffff;
+	color: #1e293b;
+}
+
+/* Animations */
+@keyframes fade-in-up {
+	from {
+		opacity: 0;
+		transform: translateY(30px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes fade-in {
+	from { opacity: 0; }
+	to { opacity: 1; }
+}
+
+@keyframes slide-in-left {
+	from {
+		opacity: 0;
+		transform: translateX(-30px);
+	}
+	to {
+		opacity: 1;
+		transform: translateX(0);
+	}
+}
+
+@keyframes count-up {
+	from { opacity: 0; transform: scale(0.8); }
+	to { opacity: 1; transform: scale(1); }
+}
+
+.animate-fade-in-up {
+	animation: fade-in-up 0.7s ease-out forwards;
+}
+
+.animate-fade-in {
+	animation: fade-in 0.6s ease-out forwards;
+}
+
+.animate-slide-in-left {
+	animation: slide-in-left 0.7s ease-out forwards;
+}
+
+/* Utility classes */
+.section-padding {
+	padding-top: 5rem;
+	padding-bottom: 5rem;
+}
+
+.section-padding-lg {
+	padding-top: 6rem;
+	padding-bottom: 6rem;
+}
